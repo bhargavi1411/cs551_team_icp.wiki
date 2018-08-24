@@ -20,3 +20,7 @@ Installed Webstorm
 ANDROID STUDIO:
 Installed Android Studio
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/android.jpg?raw=true)
+
+BRACKETS:
+Installed Brackets
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(30).png?raw=true)
