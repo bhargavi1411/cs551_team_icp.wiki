@@ -4,3 +4,6 @@ Task:ICP
 GITHUB:
 Installed Github,created an account on github desktop and clonned with repositories.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(26).png?raw=true)
+
+ZENHUB:
+Installed Zenhub and added extension to github
