@@ -12,3 +12,7 @@ Installed Zenhub and added extension to github
 CREATELY:
 created an creately account which is used as an diagramming tool
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(28).png?raw=true)
+
+WEBSTROM:
+Installed Webstrom
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(29).png?raw=true)
