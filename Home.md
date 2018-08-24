@@ -7,4 +7,4 @@ Installed Github,created an account on github desktop and clonned with repositor
 
 ZENHUB:
 Installed Zenhub and added extension to github
-https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20zenhub.png?raw=true
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20zenhub.png?raw=true)
