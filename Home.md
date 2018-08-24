@@ -16,3 +16,7 @@ created an creately account which is used as an diagramming tool
 WEBSTORM:
 Installed Webstorm
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(29).png?raw=true)
+
+ANDROID STUDIO:
+Installed Android Studio
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/android.jpg?raw=true)
