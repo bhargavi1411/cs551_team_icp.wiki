@@ -28,3 +28,7 @@ Installed Brackets
 IONIC:
 Installed Ionic
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(31).png?raw=true)
+
+NPM:
+Installed Npm
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(33).png?raw=true)
