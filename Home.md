@@ -24,3 +24,7 @@ Installed Android Studio
 BRACKETS:
 Installed Brackets
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(30).png?raw=true)
+
+IONIC:
+Installed Ionic
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(31).png?raw=true)
