@@ -10,6 +10,7 @@ Technologies Used:
 HTML/CSS
 code Screenshots:
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20code%20snippet1.PNG?raw=true)
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20code%20snippet2.PNG?raw=true)
 output:
 
 
