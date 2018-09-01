@@ -8,6 +8,8 @@ Create a single page application using bootstrap framework
 2. Pass those values and display weather details ofthe city like temperature and weather condition for next 5 hours.
 Technologies Used:
 HTML/CSS
+code Screenshots:
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20code%20snippet1.PNG?raw=true)
 output:
 
 
