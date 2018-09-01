@@ -15,6 +15,7 @@ code Screenshots:
 output Screenshots:
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2Output.PNG?raw=true)
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20output1.PNG?raw=true)
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20output2.PNG?raw=true)
 
 
 References:
