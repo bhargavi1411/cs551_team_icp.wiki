@@ -12,10 +12,17 @@ code Screenshots:
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20code%20snippet1.PNG?raw=true)
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20code%20snippet2.PNG?raw=true)
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20code%20snippet3.PNG?raw=true)
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20code%20snippet4.PNG?raw=true)
 output Screenshots:
+It asks for two text fields state code and city name after that it displays the temperature for the next five hours.
+This is for input 
+we have given input as MO and kansas city.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2Output.PNG?raw=true)
+As for the output it displays the temperature for the next five hours in kansas city.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20output1.PNG?raw=true)
+This is the output for Dallas in Texas
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20output2.PNG?raw=true)
+This is the output for the sandiego in California
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/ICP2%20output%203.PNG?raw=true)
 
 References:
