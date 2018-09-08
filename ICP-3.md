@@ -6,3 +6,4 @@ Task:
 3.Use Watson Text to speech API using url-2 to speak out the searched keyword.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(34).png?raw=true)
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(35).png?raw=true)
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(36).png?raw=true)
