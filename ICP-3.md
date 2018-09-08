@@ -19,12 +19,12 @@ output:
 We have entered the word egg.It displays the calories and the weight serving per person.
 Using IBM Watson we the entered text is converted into speech.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(37).png?raw=true)
-We have entered the word egg.It displays the calories and the weight serving per person
+We have entered the word Milk.It displays the calories and the weight serving per person
 Using IBM Watson we the entered text is converted into speech.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(38).png?raw=true)
-We have entered the word egg.It displays the calories and the weight serving per person
+We have entered the word Orange.It displays the calories and the weight serving per person
 Using IBM Watson we the entered text is converted into speech.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(39).png?raw=true)
-We have entered the word egg.It displays the calories and the weight serving per person
+We have entered the word Apple.It displays the calories and the weight serving per person
 Using IBM Watson we the entered text is converted into speech.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot%20(40).png?raw=true)
