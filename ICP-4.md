@@ -17,3 +17,4 @@ Code Screenshots
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Translateactivity3-java.PNG?raw=true)
 
 Output Screenshots
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/screen%201.PNG?raw=true)
