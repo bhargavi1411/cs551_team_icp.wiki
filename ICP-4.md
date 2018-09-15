@@ -12,6 +12,6 @@ The tools used for this ICP are
 3.XML.
 Code Screenshots
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/content_translate-xml.PNG?raw=true)
-
+![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Translateactivity-java.PNG?raw=true)
 
 Output Screenshots
