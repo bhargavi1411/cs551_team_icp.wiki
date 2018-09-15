@@ -16,8 +16,18 @@ Code Screenshots
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Translateactivity2-java.PNG?raw=true)
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Translateactivity3-java.PNG?raw=true)
 
+
+
+
 Output Screenshots
+First the  a[pplication asks for username and password which we have to enter.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/screen%201.PNG?raw=true)
+
+We have enter the username and password.If the credentials are valid then we can perform our required task.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/Screenshot_1536989872.png?raw=true)
+
+We have to select the source and destination language for the word we want to search.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/screen%203.PNG?raw=true)
+We have selected the source language as English and destination language as
+The word  is converted into a hindi word.
 ![](https://github.com/bhargavi1411/cs551_team_icp/blob/master/screen%204.PNG?raw=true)
